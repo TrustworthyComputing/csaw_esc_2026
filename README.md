@@ -4,6 +4,7 @@ CSAW 2026 Embedded Security Challenge (ESC)
 
 ## Quick Links
 
+* [WINNERS Announced](https://github.com/TrustworthyComputing/csaw_esc_2026/blob/main/Finals-Leaderboard.md)
 * [ESP32 Arduino Docs](https://docs.espressif.com/projects/arduino-esp32/en/latest/)
 * [Deliverables](https://github.com/TrustworthyComputing/csaw_esc_2026/blob/main/deliverables.md)
 * [Deadlines/Logistics](https://github.com/TrustworthyComputing/csaw_esc_2026/blob/main/logistics.md#competition-deadlines)
@@ -21,7 +22,7 @@ ESC 2026 will be held in multiple regions: US-Canada, Europe, and India, with th
 -   **CSAW Europe**: Grenoble Institute of Technology - ESISAR, Grenoble, France.
 -   **CSAW India**: Indian Institute of Technology Kanpur, Kanpur, India.
 
-The competition is organized in all regions under the supervision of Professor Nektarios Tsoutsos (University of Delaware), with Dimitris Papaderakis and Nikolas Moraitis as the main ESC Contributors, and Kashfia Farheen and Rostin Shokri as the US challenge leads. 
+The competition is organized in all regions under the supervision of Professor Nektarios Tsoutsos (University of Delaware), with Dimitris Papaderakis and Nikolas Moraitis as the main ESC Contributors, and Kashfia Farheen and Rostin Shokri as the US challenge leads.
 In Europe, the competition is organized by Amir-Pasha Mirbaha (Grenoble INP).
 In India, ESC is supervised by Professors Debapriya Basu Roy and Urbi Chatterjee (IIT Kanpur), with Dipesh as the regional challenge lead.
 
