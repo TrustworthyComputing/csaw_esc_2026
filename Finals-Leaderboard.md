@@ -13,12 +13,12 @@
 - Jaseer Abdulla
 - Aryavrat Mishra
 - Tejas Bojanapati
-- Advisor: Levchenko Kirill
+- Advisor: Kirill Levchenko
 
 ### 3rd Place: __Gatekeepers__ - University of Nevada Las Vegas
 - Chris Barr
 - Ferris Ferris
-- Advisor: Dr. Mohammad Monjur
+- Advisor: Mohammad Monjur
 
 
 ## ESC 2026 Europe Leaderboard
@@ -41,3 +41,26 @@
 - Kseniia Rogova
 - Erik Wilhelm
 - Advisor: Ali Abbasi
+
+
+## ESC 2026 India Leaderboard
+
+### 1st Place: __fugazi__ - Indian Institute of Technology, Madras
+- Krishith Vadivel
+- Sarveshwar SD
+- Avvari Rishabh
+- Advisor: Chester Rebeiro
+
+### 2nd Place: __InfoSecIITR__ - Indian Institute of Technology, Roorkee
+- Vansh Gautam
+- Aryan Gupta
+- Laksh Gupta
+- Saurav Gupta
+- Advisor: Sateesh Kumar Peddoju
+
+### 3rd Place: __Observer__ - Indian Institute of Technology, Roorkee
+- Shashank Kumar
+- Kunal Kashyap
+- Garvit Sharma
+- Tanmay Arya Rajeevalochana
+- Advisor: Sateesh Kumar Peddoju
